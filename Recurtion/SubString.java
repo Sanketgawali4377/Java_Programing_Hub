@@ -23,10 +23,5 @@ public class SubString {
 
         substr(str, 0, "");
 
-
-        
     }
-
-
-    
 }

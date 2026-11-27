@@ -1,0 +1,18 @@
+package Recurtion;
+import java.util.HashSet;
+
+public class KeyPadCombination {
+    public static String[] keypad = {".","abc","def","ghi","jkl","mno","pqrs","tu","vwx","yz"};
+
+    public static void print_combination(String str[] ){
+
+        
+
+    }
+
+    public static void main(String args[]){
+    }
+
+    
+  
+}
