@@ -2,12 +2,12 @@ package oop.constructor_oop;
 
 public class demo1 {
 
-        String name;
+        String name;     //behavior(instance of variable)
         int age;
         int rollNo;
         String college; 
 
-        void uplodeAssingnment(){
+        void uplodeAssingnment(){      //behavior(instance of method)
             System.out.println("assingnment is uploaded");
         }
 
@@ -24,7 +24,7 @@ public class demo1 {
 
     public static void main(String[] args) {
 
-        demo1 c1 = new demo1();
+        demo1 c1 = new demo1();   //dynamic memory allocation
         
         c1.name = "sanket";
         c1.rollNo = 30;
@@ -40,10 +40,10 @@ public class demo1 {
 
         demo1 c4 = new demo1();
         
-        c1.uplodeAssingnment();
+        c1.uplodeAssingnment();   
         c2.payfees();
         c1.print();
         c2.print();
-        c4.print();
+        c4.print();   //null values
     }
 }
