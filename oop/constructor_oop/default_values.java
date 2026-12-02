@@ -12,6 +12,7 @@ public class default_values {
         System.out.println(s.passed);  // false
         System.out.println(s.marks);   // 0.0
 
+        @SuppressWarnings("unused")
         int x;
         // System.out.println(x);   // uncomment: compile error
     }
