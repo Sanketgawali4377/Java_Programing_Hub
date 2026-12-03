@@ -2,7 +2,6 @@
 // the count of positive, negative and zeros entered. 
 
 
-package Exercise;
 
 import java.util.Scanner;
 

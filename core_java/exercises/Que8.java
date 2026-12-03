@@ -1,7 +1,6 @@
 // Two numbers are entered by the user, x and n.
 // Write a function to find the value of x raised to the power n.
 
-package Exercise;
 
 import java.util.Scanner;
 
