@@ -1,6 +1,6 @@
 package oop.constructor_oop;
 
-public class demo1 {
+public class ConstructorDemo {
 
         String name;     //behavior(instance of variable)
         int age;
@@ -24,21 +24,21 @@ public class demo1 {
 
     public static void main(String[] args) {
 
-        demo1 c1 = new demo1();   //dynamic memory allocation
+        demo1 c1 = new ConstructorDemo();   //dynamic memory allocation
         
         c1.name = "sanket";
         c1.rollNo = 30;
         c1.age = 18;
         c1.college = "MCOERC";
 
-        demo1 c2 = new demo1();
+        demo1 c2 = new ConstructorDemo();
 
         c2.name = "dhanashree";
         c2.rollNo = 39;
         c2.age = 20;
         c2.college = "MCOERC";
 
-        demo1 c4 = new demo1();
+        demo1 c4 = new ConstructorDemo();
         
         c1.uplodeAssingnment();   
         c2.payfees();

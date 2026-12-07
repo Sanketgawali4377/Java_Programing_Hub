@@ -4,7 +4,7 @@
 
 import java.util.Scanner;
 
-public class Que4 {
+public class Exercise04 {
     public static double circumferencec(double r){
         double calculate = 2 * 3.14 *r;
         return calculate;

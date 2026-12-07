@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class homework1 {
+public class Homework02 {
     public static void main(String[] args){
     Scanner sc =new Scanner(System.in);
     System.out.print("Enter the rows as you want :");

@@ -1,6 +1,6 @@
 package Recurtion;
 
-public class fibonacci {
+public class Fibonacci {
 
     public static void print(int term, int a, int b, int i) {
 

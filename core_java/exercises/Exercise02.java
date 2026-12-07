@@ -3,7 +3,7 @@
 
 import java.util.Scanner;
 
-public class Que2 {
+public class Exercise02 {
     public static int sum(int n) {
         int sum = 0;
         for (int i = 1; i <= n; i += 2) {

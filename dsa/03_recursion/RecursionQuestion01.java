@@ -2,7 +2,7 @@
 
 package Recurtion;
 
-public class basicQue1 {
+public class RecursionQuestion01 {
 
    
 

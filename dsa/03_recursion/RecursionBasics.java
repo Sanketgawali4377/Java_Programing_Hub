@@ -2,7 +2,7 @@
 
 package Recurtion;
 
-public class basic {
+public class RecursionBasics {
     public static void printNumb(int n){
         if(n==0){
             return;

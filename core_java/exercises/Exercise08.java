@@ -4,7 +4,7 @@
 
 import java.util.Scanner;
 
-public class Que8 {
+public class Exercise08 {
 
     public static int expo(int x, int n) {
         int result = 1;

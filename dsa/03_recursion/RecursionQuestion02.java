@@ -2,7 +2,7 @@
 
 package Recurtion;
 
-public class basicQue2{
+public class RecursionQuestion02{
 
 public static void printsum(int n , int sum,int i) {
   

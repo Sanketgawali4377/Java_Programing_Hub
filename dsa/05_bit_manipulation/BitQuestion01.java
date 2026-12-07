@@ -3,7 +3,7 @@
 
 import java.util.*;
 
-public class Que1 {
+public class BitQuestion01 {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

@@ -1,6 +1,6 @@
 package Recurtion;
 
-public class power {
+public class Power {
     public static int calp(int x,int n) {
         if(x==0){
             return 0;

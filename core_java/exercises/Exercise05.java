@@ -4,7 +4,7 @@
 
 import java.util.Scanner;
 
-public class Que5 {
+public class Exercise05 {
     public static void verification(int age){
         if(age>=18){
             System.out.print("You Age Eligible to vote:");

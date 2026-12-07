@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class Que1{
+public class Exercise01{
     public static int average(int a, int b, int c){
     int sum;
     sum = a + b + c;

@@ -2,7 +2,7 @@ package Recurtion;
 
 import java.util.HashSet;
 
-public class unique_substring {
+public class UniqueSubstrings {
 
     public static void substr(String str,int index,String newString,HashSet<String>set){
 

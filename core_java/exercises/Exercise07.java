@@ -5,7 +5,7 @@
 
 import java.util.Scanner;
 
-public class Que7 {
+public class Exercise07 {
     public static void count(int n){
         Scanner sc = new Scanner(System.in);
         int positive =0;

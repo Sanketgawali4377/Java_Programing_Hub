@@ -6,7 +6,7 @@ Original = “xyz” ; result = “xyz” */
 
 import java.util.Scanner;
 
-public class Que2 {
+public class StringQuestion02 {
     public static void main(String args[]){
 
     Scanner sc = new Scanner (System.in);

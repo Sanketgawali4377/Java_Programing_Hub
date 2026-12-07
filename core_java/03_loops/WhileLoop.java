@@ -1,5 +1,5 @@
 package loop;
 
-public class whileloop {
+public class WhileLoop {
     
 }

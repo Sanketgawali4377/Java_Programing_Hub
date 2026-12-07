@@ -4,7 +4,7 @@ class Student {
     String name; int age; boolean passed; double marks;
 }
 
-public class default_values {
+public class DefaultValues {
     public static void main(String[] args) {
         Student s = new Student();
         System.out.println(s.name);    // null

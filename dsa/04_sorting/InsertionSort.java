@@ -1,5 +1,5 @@
 
-public class InsretionSort {
+public class InsertionSort {
 
     public static void printarr(int arr[]){
         for(int i=0; i<arr.length; i++){

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Update_bit {
+public class UpdateBit {
     public static void main(String[] args){
 
         Scanner sc = new Scanner(System.in);

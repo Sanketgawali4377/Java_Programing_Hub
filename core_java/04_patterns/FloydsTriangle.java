@@ -1,4 +1,4 @@
-public class floyds_triangle{
+public class FloydsTriangle{
     public static void main(String[] args){
         int n = 5;
         int number = 1;

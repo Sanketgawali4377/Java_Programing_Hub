@@ -4,7 +4,7 @@
 
 import java.util.Scanner;
 
-public class Que1 {
+public class StringQuestion01 {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter size : ");

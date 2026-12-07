@@ -1,6 +1,6 @@
 package oop.constructor_oop;
 
-public class constructur_overloading {
+public class ConstructorOverloading {
 
     String owner_name;
     String bankName;
@@ -42,7 +42,7 @@ public class constructur_overloading {
     }
     public static void main(String[] args) {
 
-    constructur_overloading s1 = new constructur_overloading();
+    constructur_overloading s1 = new ConstructorOverloading();
 
     s1.owner_name = "sanket gawali";
     s1.bankName = "bank of india";

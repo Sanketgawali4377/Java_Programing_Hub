@@ -9,7 +9,7 @@ email = “helloWorld123@gmail.com”; username = “helloWorld123”*/
 
 import java.util.Scanner;
 
-public class Que3 {
+public class StringQuestion03 {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         String email = sc.next();

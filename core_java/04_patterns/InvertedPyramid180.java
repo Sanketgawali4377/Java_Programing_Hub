@@ -1,5 +1,5 @@
 
-public class inverted_pyramid180 {
+public class InvertedPyramid180 {
     public static void main(String[] args){
         int n = 4;
         for(int i=1; i<=n; i++){

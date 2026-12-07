@@ -8,7 +8,7 @@ Print all characters at odd indices.*/
 
 import java.util.Scanner;
 
-public class multiple_basic_que2 {
+public class MultipleBasicQuestions02 {
     public static void main(String[] args){
 
     //Find the first and last character of a string

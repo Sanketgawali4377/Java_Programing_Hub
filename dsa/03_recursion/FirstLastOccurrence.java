@@ -1,6 +1,6 @@
 package Recurtion;
 
-public class First_Last_Occurence {
+public class FirstLastOccurrence {
 
     public static int first = -1;
     public static int last = -1;

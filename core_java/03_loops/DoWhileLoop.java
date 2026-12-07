@@ -2,7 +2,7 @@ package loop;
 
 import java.util.Scanner;
 
-public class dowhile {
+public class DoWhileLoop {
 
     public static void main(String[] args) {
 

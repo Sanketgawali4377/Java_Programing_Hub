@@ -1,6 +1,6 @@
 package oop.constructor_oop;
 
-public class constructur_chaining {
+public class ConstructorChaining {
 
     String owner_name;
     String bankName;
@@ -29,7 +29,7 @@ public class constructur_chaining {
     }
     public static void main(String[] args) {
 
-        constructur_chaining s1 = new constructur_chaining(
+        constructur_chaining s1 = new ConstructorChaining(
                 "sanket gawali", "bank of india", 101, 20000);
         s1.print();
     }

@@ -7,7 +7,7 @@ Count uppercase and lowercase letters separately.
 
 import java.util.*;
 
-public class multiple_basic_que{
+public class MultipleBasicQuestions01{
     public static void main(String[] args){
 
         Scanner sc = new Scanner(System.in);

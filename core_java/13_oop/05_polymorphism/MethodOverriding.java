@@ -1,6 +1,4 @@
-package polymorphism_java;
-
-public class method_overrideing {
+public class MethodOverriding {
 
     public static void main(String[] args) {
 

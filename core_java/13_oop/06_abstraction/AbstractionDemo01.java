@@ -2,7 +2,7 @@ package abstraction_java;
 
 
 //using interface
-public class high_leve_01 {
+public class AbstractionDemo01 {
 
     public static void main(String[] args) {
 

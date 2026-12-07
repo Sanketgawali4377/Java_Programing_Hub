@@ -1,7 +1,7 @@
 
 import java.util.*;
 
-public class simple_2D {
+public class Simple2DArray {
     public static void main(String[] args){
 
         Scanner sc = new Scanner(System.in);

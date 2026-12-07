@@ -11,7 +11,7 @@ package advance_Queasion;
 import java.util.*;
 
 
-public class Que1 {
+public class AdvancedStringQuestion01 {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

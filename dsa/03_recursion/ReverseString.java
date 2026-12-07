@@ -1,6 +1,6 @@
 package Recurtion;
 
-public class RevarseString {
+public class ReverseString {
 
 
     public static void string(String str ,int index){

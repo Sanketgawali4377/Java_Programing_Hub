@@ -28,7 +28,7 @@ and column_start <= column_end. */
 
 import java.util.Scanner;
 
-public class homework {
+public class Homework01 {
     public static void main(String[] args){
 
     Scanner sc =new Scanner(System.in);
