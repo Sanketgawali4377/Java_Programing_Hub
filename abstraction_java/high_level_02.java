@@ -5,7 +5,13 @@ package abstraction_java;
 class higj_level_02{
 
     public static void main(String[] args) {
-        
+        car fc1 = new fuelcar();
+        fc1.start();
+        fc1.brack();
+
+        car ec1 = new ecar();
+        ec1.start();
+        ec1.brack();
     }
 
 }
