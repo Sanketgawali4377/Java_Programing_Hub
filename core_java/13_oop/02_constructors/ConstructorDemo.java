@@ -1,4 +1,3 @@
-package oop.constructor_oop;
 
 public class ConstructorDemo {
 
@@ -24,21 +23,21 @@ public class ConstructorDemo {
 
     public static void main(String[] args) {
 
-        demo1 c1 = new ConstructorDemo();   //dynamic memory allocation
+        ConstructorDemo c1 = new ConstructorDemo();   //dynamic memory allocation
         
         c1.name = "sanket";
         c1.rollNo = 30;
         c1.age = 18;
         c1.college = "MCOERC";
 
-        demo1 c2 = new ConstructorDemo();
+        ConstructorDemo c2 = new ConstructorDemo();
 
         c2.name = "dhanashree";
         c2.rollNo = 39;
         c2.age = 20;
         c2.college = "MCOERC";
 
-        demo1 c4 = new ConstructorDemo();
+        ConstructorDemo c4 = new ConstructorDemo();
         
         c1.uplodeAssingnment();   
         c2.payfees();

@@ -7,7 +7,6 @@ Check whether two strings are equal using equals().
 Count how many times a particular character appears.
 */
 
-package advance_Queasion;
 import java.util.*;
 
 

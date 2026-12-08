@@ -1,6 +1,5 @@
 //print sum of first n natural numbers
 
-package Recurtion;
 
 public class RecursionQuestion02{
 

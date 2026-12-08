@@ -1,4 +1,3 @@
-package oop.constructor_oop;
 
 class Student {
     String name; int age; boolean passed; double marks;

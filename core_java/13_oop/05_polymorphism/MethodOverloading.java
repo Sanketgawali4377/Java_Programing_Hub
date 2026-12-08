@@ -1,6 +1,4 @@
 
-package polymorphism_java;
-
 public class MethodOverloading {
 
     

@@ -1,6 +1,5 @@
 //print numbers 5 to 1
 
-package Recurtion;
 
 public class RecursionBasics {
     public static void printNumb(int n){

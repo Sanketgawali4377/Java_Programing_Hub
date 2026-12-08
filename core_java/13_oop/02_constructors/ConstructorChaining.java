@@ -1,4 +1,3 @@
-package oop.constructor_oop;
 
 public class ConstructorChaining {
 
@@ -12,15 +11,15 @@ public class ConstructorChaining {
     }
 
 
-    constructur_chaining(){
+    ConstructorChaining(){
         this(null, null, 0, 0);
     }
 
-    constructur_chaining(String owner_name){
+    ConstructorChaining(String owner_name){
         this(owner_name,null,0,0);
     }
 
-    constructur_chaining(String owner_name,String bankName,int accountId,int accountBalance){
+    ConstructorChaining(String owner_name,String bankName,int accountId,int accountBalance){
         this.owner_name = owner_name;
         this.bankName = bankName;
         this.accountId = accountId;
@@ -29,7 +28,7 @@ public class ConstructorChaining {
     }
     public static void main(String[] args) {
 
-        constructur_chaining s1 = new ConstructorChaining(
+        ConstructorChaining s1 = new ConstructorChaining(
                 "sanket gawali", "bank of india", 101, 20000);
         s1.print();
     }

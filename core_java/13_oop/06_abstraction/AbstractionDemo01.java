@@ -1,4 +1,3 @@
-package abstraction_java;
 
 
 //using interface

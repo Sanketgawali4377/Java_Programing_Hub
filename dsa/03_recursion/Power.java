@@ -1,4 +1,3 @@
-package Recurtion;
 
 public class Power {
     public static int calp(int x,int n) {

@@ -1,5 +1,4 @@
 //print factorial of a number n
-package Recurtion;
 
 public class Factorial {
     public static int print(int n) {

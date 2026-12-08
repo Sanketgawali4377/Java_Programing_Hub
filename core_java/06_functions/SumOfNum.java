@@ -1,4 +1,3 @@
-package function;
 import java.util.Scanner;
 public class SumOfNum{
 public static int calculatesum(int a, int b){

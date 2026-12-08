@@ -1,4 +1,3 @@
-package oop.constructor_oop;
 
 public class SuperKeyword{
 

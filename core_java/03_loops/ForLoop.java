@@ -1,4 +1,3 @@
-package loop;
 import java.util.*;
 public class ForLoop {
     public static void main(String[] args){

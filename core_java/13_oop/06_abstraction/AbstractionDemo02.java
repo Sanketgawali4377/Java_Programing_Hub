@@ -1,6 +1,5 @@
 //using abstract class
 
-package abstraction_java;
 
 class higj_level_02{
 

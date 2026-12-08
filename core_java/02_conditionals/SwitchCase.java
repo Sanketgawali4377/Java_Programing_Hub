@@ -1,4 +1,3 @@
-package conditional_statements;
 import java.util.*;
 public class SwitchCase{
     public static void main(String args[]){

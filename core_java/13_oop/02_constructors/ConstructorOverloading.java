@@ -1,4 +1,3 @@
-package oop.constructor_oop;
 
 public class ConstructorOverloading {
 
@@ -12,28 +11,28 @@ public class ConstructorOverloading {
     }
 
 
-    constructur_overloading(){
+    ConstructorOverloading(){
 
     }
 
-    constructur_overloading(String owner_name){
+    ConstructorOverloading(String owner_name){
         this.owner_name = owner_name;
         
     }
 
-    constructur_overloading(String owner_name,String bankName){
+    ConstructorOverloading(String owner_name,String bankName){
         this.owner_name = owner_name;
         this.bankName = bankName;
         
     }
 
-    constructur_overloading(String owner_name,String bankName,int accountId){
+    ConstructorOverloading(String owner_name,String bankName,int accountId){
         this.owner_name = owner_name;
         this.bankName = bankName;
         this.accountId = accountId;
     }
 
-    constructur_overloading(String owner_name,String bankName,int accountId,int accountBalance){
+    ConstructorOverloading(String owner_name,String bankName,int accountId,int accountBalance){
         this.owner_name = owner_name;
         this.bankName = bankName;
         this.accountId = accountId;
@@ -42,7 +41,7 @@ public class ConstructorOverloading {
     }
     public static void main(String[] args) {
 
-    constructur_overloading s1 = new ConstructorOverloading();
+    ConstructorOverloading s1 = new ConstructorOverloading();
 
     s1.owner_name = "sanket gawali";
     s1.bankName = "bank of india";
