@@ -8,7 +8,10 @@ public class AutoUnboxing {
 
         System.out.println(y);  //unboxing
 
+        Integer a = 20;
+        int b = a;  //unboxing
 
+        System.out.println(b);
     }
     
 }
