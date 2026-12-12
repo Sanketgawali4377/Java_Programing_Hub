@@ -12,7 +12,7 @@ public class static_class {
 
     Scanner sc = new Scanner(System.in);
 
-    System.out.println("Enter Quantity:");
+    System.out.print("Enter Quantity:");
     double quantity = sc.nextDouble();
 
     store.sells sells = new store.sells(outer,quantity );
@@ -22,7 +22,7 @@ public class static_class {
         System.out.println("1. watter bottal");
         System.out.println("2. beverages");
 
-        System.out.println("Select The Product :");
+        System.out.print("Select The Product :");
 
 
         int choise = sc.nextInt();
@@ -69,14 +69,14 @@ class store{
         }
         void revenue_water(){
 
-            System.out.println("revenue of water bottal :");
+            System.out.print("revenue of water bottal :");
             System.out.println(outer.rate_wb * quantity);
 
         }
 
         void beverages(){
 
-            System.out.println("revenue of beverages :");
+            System.out.print("revenue of beverages :");
             System.out.println(outer.rate_b * quantity);
 
         }
