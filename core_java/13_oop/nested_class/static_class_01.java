@@ -2,7 +2,7 @@ package nested_class;
 
 import java.util.*;
 
-public class static_class {
+public class static_class_01 {
 
     public static void main(String[] args) {
         

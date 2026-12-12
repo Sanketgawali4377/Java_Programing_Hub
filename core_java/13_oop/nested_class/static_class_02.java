@@ -1,6 +1,6 @@
 package nested_class;
 
-public class bank {
+public class static_class_02 {
 
     public static void main(String[] args) {
 
