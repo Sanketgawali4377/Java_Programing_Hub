@@ -8,7 +8,7 @@ public class inner_class {
         outer out = new outer();
 
         //step two
-        outer.inner innre = out.new inner();
+        outer.inner inner = out.new inner();
 
 
         //Use Only When Refference Of Outer Veriable Is Not Needed
