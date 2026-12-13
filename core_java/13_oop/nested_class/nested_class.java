@@ -28,11 +28,7 @@ class Outer{
 
 
         void fun(){
-            System.out.println("Learning The Syntax Of Object Creation When class IS Nested");
-        }
-
-
-
-
+            System.out.println("Learning The Syntax Of Object Creation When Class IS Nested");
+        } 
     }
 }
