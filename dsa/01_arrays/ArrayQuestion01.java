@@ -23,6 +23,8 @@ public class ArrayQuestion01 {
     for(int i=0; i<size; i++){
       if(arr[i]==search){
         System.out.print("number found at array at " + i + " position");
+      }else{
+        System.out.println("number not found in array");
       }
  
     }

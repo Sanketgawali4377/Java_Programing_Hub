@@ -17,6 +17,8 @@ abstract class human implements walking{
 
     //if we dont want to give functionality here then declare it abstract
 
+    abstract public void walk();
+
 }
 
 class student extends human{

@@ -14,7 +14,7 @@ public class Simple2DArray {
 
         for(int i=0; i<cols; i++){
             for(int j=0; j<rows; j++){
-                number[i][j] = sc.nextInt();;
+                number[i][j] = sc.nextInt();
             }
         }
 
@@ -29,6 +29,3 @@ public class Simple2DArray {
     }
     
 }
-
-    
-

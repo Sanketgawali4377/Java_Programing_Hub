@@ -1,6 +1,10 @@
-public class interface_inheritance {
+public class multiple_inheritance {
 
     public static void main(String[] args) {
+
+        c c = new c();
+        c.fun1();
+        c.fun2();
         
     }
     
