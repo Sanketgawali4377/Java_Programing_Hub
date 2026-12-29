@@ -41,13 +41,13 @@ public class AdvancedStringQuestion01 {
         //Extract the first 5 characters using substring().
         //Extract the last 4 characters using substring().
 
-        System.out.println("First Five Charecter Of First String: "+ name1.substring(0,5));
+        System.out.println("First Five Character Of First String: "+ name1.substring(0,5));
         
-        System.out.println("First Four Charecter Of First String: " + name1.substring(0,4));
+        System.out.println("First Four Character Of First String: " + name1.substring(0,4));
         
-        System.out.println("First Five Charecter Of First String: " + name2.substring(0,5));
+        System.out.println("First Five Character Of First String: " + name2.substring(0,5));
 
-        System.out.println("First Four Charecter Of First String: " + name2.substring(0,4));
+        System.out.println("First Four Character Of First String: " + name2.substring(0,4));
 
 
         //Check whether two strings are equal using equals().

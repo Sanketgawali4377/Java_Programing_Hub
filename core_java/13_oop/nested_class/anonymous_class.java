@@ -4,7 +4,7 @@ public class anonymous_class {
 
     public static void main(String[] args) {
 
-        //annonymous
+        //anonymous
         //rule we can make anything excluding constructor
 
         random out = new random(){

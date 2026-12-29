@@ -6,13 +6,13 @@ public class ConstructorDemo {
         int rollNo;
         String college; 
 
-        void uplodeAssingnment(){      //behavior(instance of method)
-            System.out.println("assingnment is uploaded");
+        void uploadAssignment(){      //behavior(instance of method)
+            System.out.println("assignment is uploaded");
         }
 
 
         void payfees(){
-            System.out.println("fees are payed");
+            System.out.println("fees are paid");
         }
 
 
@@ -39,7 +39,7 @@ public class ConstructorDemo {
 
         ConstructorDemo c4 = new ConstructorDemo();
         
-        c1.uplodeAssingnment();   
+        c1.uploadAssignment();   
         c2.payfees();
         c1.print();
         c2.print();

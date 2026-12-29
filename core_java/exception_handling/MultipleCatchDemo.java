@@ -6,7 +6,7 @@ Take an index from the user, convert that element to an integer and print `100 /
 * Add a general `catch (Exception e)` in the correct position.
 * Test with indexes `0`, `1`, `2`, `3` and `10`. suggest name for file */
 
-package core_java.exception_handeling;
+package core_java.exception_handling;
 
 import java.util.Scanner;
 

@@ -5,7 +5,7 @@ public class static_class_02 {
     public static void main(String[] args) {
 
         BankAccount bank = new BankAccount();
-        bank.computeIntrest(7000);
+        bank.computeInterest(7000);
 
 
         
@@ -14,13 +14,13 @@ public class static_class_02 {
 }
 
 class BankAccount{
-    private static double calculateYearly(double principle,double rate){
-        return principle * rate;
+    private static double calculateYearly(double principal,double rate){
+        return principal * rate;
     }
-    public double computeIntrest(double principle){
+    public double computeInterest(double principal){
 
-        System.out.println(BankAccount.calculateYearly(principle, 0.9));
-        return BankAccount.calculateYearly(principle, 0.9);
+        System.out.println(BankAccount.calculateYearly(principal, 0.9));
+        return BankAccount.calculateYearly(principal, 0.9);
     }
 
 
