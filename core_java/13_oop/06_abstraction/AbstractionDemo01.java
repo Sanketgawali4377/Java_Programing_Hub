@@ -41,12 +41,12 @@ class birdfly implements flyable{
 
     @Override 
     public void land(){
-        System.out.println("bird is has landed");
+        System.out.println("bird has landed");
     }
 
     @Override 
     public void fly(){
-        System.out.println("bired is flyng");
+        System.out.println("bird is flying");
     }
 
 }
@@ -56,7 +56,7 @@ class plane implements flyable{
 
     @Override 
     public void fly(){
-        System.out.println("plane is flyng");
+        System.out.println("plane is flying");
     }
 
     @Override 

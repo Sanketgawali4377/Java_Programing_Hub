@@ -5,7 +5,7 @@ public class dynamic_dispatch {
 
         //dynamic dispatch
         
-        payment p1 = new craditcard();
+        payment p1 = new creditcard();
         p1.payment_method();
 
         payment p2 = new debitcard();
@@ -20,12 +20,12 @@ interface payment {
     void payment_method();
 
 }
-class craditcard implements payment{
+class creditcard implements payment{
 
     @Override
     public void payment_method(){
 
-            System.out.println("paying via cradit card");
+            System.out.println("paying via credit card");
 
     }
     }

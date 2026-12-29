@@ -7,7 +7,7 @@ public class TwoDArrayQuestion02 {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter How Many Colums You Want :");
+        System.out.print("Enter How Many Columns You Want :");
         int cols = sc.nextInt();
         
         System.out.print("Enter How Many Rows You Want :");

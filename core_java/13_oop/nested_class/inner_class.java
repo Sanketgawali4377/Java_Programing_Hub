@@ -11,7 +11,7 @@ public class inner_class {
         outer.inner inner = out.new inner();
 
 
-        //Use Only When Refference Of Outer Veriable Is Not Needed
+        //Use Only When Reference Of Outer Variable Is Not Needed
         //outer.inner inner = new outer().new inner();
 
         inner.fun();
@@ -26,7 +26,7 @@ class outer{
 
         void fun(){
 
-            System.out.println("inner nested clss");
+            System.out.println("inner nested class");
         }
 
 

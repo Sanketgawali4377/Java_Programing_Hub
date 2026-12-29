@@ -1,9 +1,9 @@
-package core_java.exception_handeling;
+package core_java.exception_handling;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-public class basic {
+public class Basic {
 
     public static void main(String[] args) {
 

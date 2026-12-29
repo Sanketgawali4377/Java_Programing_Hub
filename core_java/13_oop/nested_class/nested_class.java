@@ -16,7 +16,7 @@ public class nested_class {
 
         //Outer.Inner inner = new Outer().new Inner();
 
-        //Use Only Whan The Object Of Outer Class Is Not Needed  
+        //Use Only When The Object Of Outer Class Is Not Needed  
 
         
     }

@@ -4,11 +4,11 @@ public class SuperKeyword{
     public static void main(String[] args) {
 
 
-        enginneringStudent es1 = new enginneringStudent("sanket gawali", 18,"mcoerc", "computer engginering");
+        engineeringStudent es1 = new engineeringStudent("sanket gawali", 18,"mcoerc", "computer engineering");
         // es1.name = "sanket gawali";
         // es1.age = 18;
         // es1.college = "mcoerc";
-        // es1.branch = "computer enginneing";
+        // es1.branch = "computer engineering";
         es1.print();
     
     }
@@ -32,12 +32,12 @@ class student{
 
     }
 }
-class enginneringStudent extends student{
+class engineeringStudent extends student{
     String college;
     String branch;
 
 
-    enginneringStudent(String name, int age, String college ,String branch){
+    engineeringStudent(String name, int age, String college ,String branch){
 
     super(name ,age );
 
@@ -46,7 +46,7 @@ class enginneringStudent extends student{
         this.branch = branch;
     }
 
-    enginneringStudent(){
+    engineeringStudent(){
 
     }
 

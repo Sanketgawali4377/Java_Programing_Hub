@@ -36,11 +36,11 @@ public class MultipleBasicQuestions02 {
 
 //Print all characters at even indices.
 //Print all characters at odd indices
-System.out.println("---------- charecter At Even Index ---------");
+System.out.println("---------- character At Even Index ---------");
 for(int i=0; i<name.length(); i++){
     if(i%2==0){
          
-         System.out.println("Charecter At  :"+ name.charAt(i) + " ");
+         System.out.println("Character At  :"+ name.charAt(i) + " ");
     }
    }
 
@@ -48,7 +48,7 @@ for(int i=0; i<name.length(); i++){
     for(int i=0; i<name.length(); i++){
        
     if (i%2 != 2){
-        System.out.println("Charecter At Odd :"+ name.charAt(i) + " ");
+        System.out.println("Character At Odd :"+ name.charAt(i) + " ");
     }
    }
     sc.close();

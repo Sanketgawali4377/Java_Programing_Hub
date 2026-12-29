@@ -6,10 +6,10 @@ import java.util.Scanner;
 public class Exercise03 {
     public static void greater(int n1,int n2){
         if(n1>n2){
-            System.out.print("Grater Value Are :" +n1 );
+            System.out.print("Greater value is :" +n1 );
         }
         if(n1<n2){
-            System.out.print("Grater Value Are :" +n2 );
+            System.out.print("Greater value is :" +n2 );
         }
         else{
             System.out.print("Invalid Input !");

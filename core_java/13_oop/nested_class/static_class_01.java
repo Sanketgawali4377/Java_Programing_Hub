@@ -19,7 +19,7 @@ public class static_class_01 {
 
         
         System.out.println("Select The Product You Want To Calculate The Revenue");
-        System.out.println("1. watter bottal");
+        System.out.println("1. water bottle");
         System.out.println("2. beverages");
 
         System.out.print("Select The Product :");
@@ -51,7 +51,7 @@ public class static_class_01 {
  
 class store{
 
-    double water_bottal;
+    double water_bottle;
     double beverages;
 
     int rate_wb = 15;
@@ -69,7 +69,7 @@ class store{
         }
         void revenue_water(){
 
-            System.out.print("revenue of water bottal :");
+            System.out.print("revenue of water bottle :");
             System.out.println(outer.rate_wb * quantity);
 
         }

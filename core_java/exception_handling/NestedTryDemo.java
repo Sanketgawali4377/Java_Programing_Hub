@@ -5,7 +5,7 @@ Cause each exception in turn, and note which lines get skipped each time.*/
 
 
 
-package core_java.exception_handeling;
+package core_java.exception_handling;
 
 import java.util.Scanner;
 
